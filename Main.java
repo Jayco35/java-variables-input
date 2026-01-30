@@ -4,13 +4,13 @@ public class VariablePractice {
     public static void main(String[] args) {
 
         // 1. Declare a String variable called name and assign a value
-        String name = "Alex";
+        String name = "Jay";
 
         // 2. Declare an integer variable called age and assign a value
         int age = 25;
 
         // 3. Declare a character variable called theCharacter and assign a value
-        char theCharacter = 'A';
+        char theCharacter = 'J';
 
         // 4. Declare a double variable called interestRate and assign a value
         double interestRate = 3.75;
@@ -49,5 +49,6 @@ public class VariablePractice {
         double accountBalance = scanner.nextDouble();
 
         System.out.printf("Account Balance: %.2f%n", accountBalance);
+
 
         scanner.close();
